@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Areeka ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#000000,#2b0036,#ff1493);
+    color:white;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+.container{
+    width:100%;
+    max-width:900px;
+    margin:auto;
+    padding:30px 20px;
+    text-align:center;
+}
+
+h1{
+    color:#ff69b4;
+    font-size:48px;
+    text-shadow:0 0 20px #ff1493;
+    animation:glow 2s infinite alternate;
+}
+
+h2{
+    color:white;
+    margin-top:25px;
+    margin-bottom:15px;
+    text-shadow:0 0 12px #ff1493;
+}
+
+p{
+    color:white;
+    font-size:20px;
+    line-height:1.8;
+    margin:10px 0;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #ff69b4;
+    }
+    to{
+        text-shadow:0 0 35px #ff1493;
+    }
+}
+
+.heart{
+    font-size:60px;
+    animation:float 3s infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+    100%{transform:translateY(0);}
+}
+
+.loading span{
+    display:inline-block;
+    width:15px;
+    height:15px;
+    background:#ff69b4;
+    border-radius:50%;
+    margin:5px;
+    animation:pulse 1.5s infinite;
+}
+
+.loading span:nth-child(2){
+    animation-delay:.3s;
+}
+
+.loading span:nth-child(3){
+    animation-delay:.6s;
+}
+
+@keyframes pulse{
+    0%,100%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.5);
+    }
+}.message,
+.surprise{
+    margin-top:30px;
+    padding:25px;
+    border:2px solid #ff69b4;
+    border-radius:20px;
+    background:rgba(255,255,255,0.05);
+    box-shadow:0 0 20px #ff1493;
+    animation:fadeIn 2s;
+}
+
+.message h3{
+    color:#ff69b4;
+    margin-bottom:15px;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ff1493;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 20px #ff69b4;
+}
+
+#loveMessage{
+    display:none;
+    margin-top:20px;
+    font-size:28px;
+    color:#ff69b4;
+    animation:fadeIn 1.5s;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.reason-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin-top:25px;
+}
+
+.reason-card{
+    background:rgba(255,255,255,0.08);
+    border:2px solid #ff69b4;
+    border-radius:18px;
+    padding:20px;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 0 15px #ff1493;
+    transition:.3s;
+}
+
+.reason-card:hover{
+    transform:scale(1.05);
+}.reason-card{
+    animation:cardFloat 3s ease-in-out infinite;
+}
+
+@keyframes cardFloat{
+
+0%{
+    transform:translateY(0);
+}
+
+50%{
+    transform:translateY(-12px);
+}
+
+100%{
+    transform:translateY(0);
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card" id="lockScreen">
+    <h1>🔐 SECRET ACCESS 🔐</h1>
+
+    <p>Enter Birthday Password</p>
+
+    <input id="pass" type="password" placeholder="Password">
+
+    <button onclick="unlock()">Unlock ❤️</button>
+
+    <div id="msg"></div>
+</div>
+
+<div id="birthdayPage" style="display:none;">
+
+<div class="container">
+  
+<h1>Welcome Areeka Gul</h1>
+
+<p>Decrypting beautiful birthday memories...</p>
+
+<div class="loading">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<h2>Access Granted ❤️</h2>
+
+<div class="birthday">
+
+    <h2>🎂 Happy Birthday Areeka Gul 🎂</h2>
+
+    <p>Wishing you a very Happy Birthday! ❤️</p>
+
+    <p>
+        May Allah bless you with happiness, success,
+        good health and countless beautiful moments.
+    </p>
+
+    <p>
+        Keep smiling, keep shining, and always stay happy. 🌸✨
+    </p>
+
+</div>
+
+<div class="message">
+
+    <h2>💌 A Special Letter For You</h2>
+
+    <p>Dear Areeka Gul ❤️</p>
+
+    <p>
+        This website was made especially for you.
+        Every line, every animation and every surprise
+        is a small gift to make your birthday memorable.
+    </p>
+
+    <p>
+        I hope your life is always filled with joy,
+        peace and endless smiles.
+    </p>
+
+    <h3>Happy Birthday Once Again! 🎂</h3>
+
+</div>
+
+<div class="surprise">
+
+    <h2>🎁 A Special Surprise For You 🎁</h2>
+
+    <p>Click the button to reveal your surprise ❤️</p>
+
+    <button onclick="showSurprise()">
+        Open Surprise ✨
+    </button>
+
+    <div id="loveMessage">
+        ❤️ I Love You ❤️
+        <br>
+        💕 Forever Special 💕
+    </div>
+
+    </div>
+
+</div>
+<script>
+function showSurprise() {
+    document.getElementById("loveMessage").style.display = "block";
+}
+</script>
+<style>
+
+.reasons-section{
+    margin-top:60px;
+    padding:30px 10px;
+    text-align:center;
+}
+
+.reasons-title{
+    color:#ff69b4;
+    font-size:35px;
+    text-shadow:0 0 20px #ff1493;
+}
+
+.reasons-subtitle{
+    margin:15px;
+    color:white;
+}
+
+.cards-box{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:20px;
+    margin-top:30px;
+    width:100%;
+}
+
+.reason-card{
+    height:150px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:rgba(255,255,255,0.10);
+    border:2px solid #ff69b4;
+    border-radius:25px;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+    box-shadow:0 0 20px #ff1493;
+    transition:.4s;
+}
+
+.reason-card:hover{
+    transform:scale(1.08);
+}
+
+#reasonPopup{
+    display:none;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:80%;
+    max-width:400px;
+    padding:30px;
+    background:#ff1493;
+    color:white;
+    border-radius:30px;
+    font-size:22px;
+    text-align:center;
+    box-shadow:0 0 40px white;
+    z-index:999;
+}.floating-elements{
+    position:fixed;
+    bottom:-30px;
+    left:0;
+    width:100%;
+    font-size:35px;
+    text-align:center;
+    animation:emojiFlow 8s linear infinite;
+    pointer-events:none;
+}
+
+@keyframes emojiFlow{
+
+0%{
+transform:translateY(100vh);
+}
+
+100%{
+transform:translateY(-120vh);
+}
+
+}
+.card{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:90%;
+    max-width:360px;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,20,147,.12);
+    border:2px solid #ff1493;
+    box-shadow:0 0 25px #ff1493;
+    text-align:center;
+    backdrop-filter:blur(10px);
+    z-index:9999;
+}
+
+.card input{
+    width:100%;
+    padding:14px;
+    margin-top:15px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    background:#111;
+    color:white;
+    text-align:center;
+    font-size:16px;
+}
+
+.card button{
+    width:100%;
+    margin-top:15px;
+}
+
+#msg{
+    margin-top:15px;
+    color:white;
+    font-weight:bold;
+}
+.final-section{
+    text-align:center;
+    margin:80px 20px;
+}
+
+.hug-scene{
+    position:relative;
+    height:130px;
+    width:300px;
+    margin:auto;
+}
+
+.boy,
+.girl,
+.hug{
+    position:absolute;
+    top:20px;
+    font-size:70px;
+}
+
+.boy{
+    left:0;
+    animation:boyMove 4s forwards;
+}
+
+.girl{
+    right:0;
+    animation:girlMove 4s forwards;
+}
+
+.hug{
+    left:50%;
+    transform:translateX(-50%);
+    opacity:0;
+    animation:hugAppear 4s forwards;
+}
+
+
+@keyframes boyMove{
+
+0%{
+left:0;
+opacity:1;
+}
+
+75%{
+left:100px;
+opacity:1;
+}
+
+100%{
+left:100px;
+opacity:0;
+}
+
+}
+
+
+@keyframes girlMove{
+
+0%{
+right:0;
+opacity:1;
+}
+
+75%{
+right:100px;
+opacity:1;
+}
+
+100%{
+right:100px;
+opacity:0;
+}
+
+}
+
+
+@keyframes hugAppear{
+
+0%,75%{
+opacity:0;
+transform:translateX(-50%) scale(0.5);
+}
+
+100%{
+opacity:1;
+transform:translateX(-50%) scale(1);
+}
+
+}
+
+
+.final-text{
+    color:white;
+    font-size:22px;
+    line-height:1.8;
+    margin-top:25px;
+}
+</style>
+
+
+<section class="reasons-section">
+
+<h2 class="reasons-title">
+💖 100 Reasons Why You Are Special 💖
+</h2>
+
+<p></p>
+<p class="reasons-subtitle">
+Tap a card and discover a reason ✨
+</p>
+
+<div class="floating-elements">
+💖 ✨ 🌸 🦋 💫 💗 ⭐
+</div>
+
+<div class="cards-box">
+  
+</div>
+<div class="cards-box">
+
+<div class="reason-card" onclick="openReason(1)">
+💌 Card 1
+</div>
+
+<div class="reason-card" onclick="openReason(2)">
+🌸 Card 2
+</div>
+
+<div class="reason-card" onclick="openReason(3)">
+🦋 Card 3
+</div>
+
+<div class="reason-card" onclick="openReason(4)">
+✨ Card 4
+</div>
+
+<div class="reason-card" onclick="openReason(5)">
+💖 Card 5
+</div>
+
+<div class="reason-card" onclick="openReason(6)">
+🌷 Card 6
+</div>
+
+<div class="reason-card" onclick="openReason(7)">
+💫 Card 7
+</div>
+
+<div class="reason-card" onclick="openReason(8)">
+🌸 Card 8
+</div>
+
+<div class="reason-card" onclick="openReason(9)">
+💗 Card 9
+</div>
+
+<div class="reason-card" onclick="openReason(10)">
+⭐ Card 10
+</div>
+<div class="reason-card" onclick="openReason(11)">
+🌹 Card 11
+</div>
+
+<div class="reason-card" onclick="openReason(12)">
+💖 Card 12
+</div>
+
+<div class="reason-card" onclick="openReason(13)">
+🦋 Card 13
+</div>
+
+<div class="reason-card" onclick="openReason(14)">
+✨ Card 14
+</div>
+
+<div class="reason-card" onclick="openReason(15)">
+🌸 Card 15
+</div>
+
+<div class="reason-card" onclick="openReason(16)">
+💫 Card 16
+</div>
+
+<div class="reason-card" onclick="openReason(17)">
+💗 Card 17
+</div>
+
+<div class="reason-card" onclick="openReason(18)">
+⭐ Card 18
+</div>
+
+<div class="reason-card" onclick="openReason(19)">
+🌷 Card 19
+</div>
+
+<div class="reason-card" onclick="openReason(20)">
+💌 Card 20
+</div><div class="reason-card" onclick="openReason(21)">
+💖 Card 21
+</div>
+
+<div class="reason-card" onclick="openReason(22)">
+🌸 Card 22
+</div>
+
+<div class="reason-card" onclick="openReason(23)">
+🦋 Card 23
+</div>
+
+<div class="reason-card" onclick="openReason(24)">
+✨ Card 24
+</div>
+
+<div class="reason-card" onclick="openReason(25)">
+💫 Card 25
+</div>
+
+<div class="reason-card" onclick="openReason(26)">
+💗 Card 26
+</div>
+
+<div class="reason-card" onclick="openReason(27)">
+🌷 Card 27
+</div>
+
+<div class="reason-card" onclick="openReason(28)">
+⭐ Card 28
+</div>
+
+<div class="reason-card" onclick="openReason(29)">
+🌹 Card 29
+</div>
+
+<div class="reason-card" onclick="openReason(30)">
+💌 Card 30
+</div><div class="reason-card" onclick="openReason(31)">
+💖 Card 31
+</div>
+
+<div class="reason-card" onclick="openReason(32)">
+🌸 Card 32
+</div>
+
+<div class="reason-card" onclick="openReason(33)">
+🦋 Card 33
+</div>
+
+<div class="reason-card" onclick="openReason(34)">
+✨ Card 34
+</div>
+
+<div class="reason-card" onclick="openReason(35)">
+💫 Card 35
+</div>
+
+<div class="reason-card" onclick="openReason(36)">
+💗 Card 36
+</div>
+
+<div class="reason-card" onclick="openReason(37)">
+🌷 Card 37
+</div>
+
+<div class="reason-card" onclick="openReason(38)">
+⭐ Card 38
+</div>
+
+<div class="reason-card" onclick="openReason(39)">
+🌹 Card 39
+</div>
+
+<div class="reason-card" onclick="openReason(40)">
+💌 Card 40
+</div><div class="reason-card" onclick="openReason(41)">
+💖 Card 41
+</div>
+
+<div class="reason-card" onclick="openReason(42)">
+🌸 Card 42
+</div>
+
+<div class="reason-card" onclick="openReason(43)">
+🦋 Card 43
+</div>
+
+<div class="reason-card" onclick="openReason(44)">
+✨ Card 44
+</div>
+
+<div class="reason-card" onclick="openReason(45)">
+💫 Card 45
+</div>
+
+<div class="reason-card" onclick="openReason(46)">
+💗 Card 46
+</div>
+
+<div class="reason-card" onclick="openReason(47)">
+🌷 Card 47
+</div>
+
+<div class="reason-card" onclick="openReason(48)">
+⭐ Card 48
+</div>
+
+<div class="reason-card" onclick="openReason(49)">
+🌹 Card 49
+</div>
+
+<div class="reason-card" onclick="openReason(50)">
+💌 Card 50
+</div><div class="reason-card" onclick="openReason(51)">
+💖 Card 51
+</div>
+
+<div class="reason-card" onclick="openReason(52)">
+🌸 Card 52
+</div>
+
+<div class="reason-card" onclick="openReason(53)">
+🦋 Card 53
+</div>
+
+<div class="reason-card" onclick="openReason(54)">
+✨ Card 54
+</div>
+
+<div class="reason-card" onclick="openReason(55)">
+💫 Card 55
+</div>
+
+<div class="reason-card" onclick="openReason(56)">
+💗 Card 56
+</div>
+
+<div class="reason-card" onclick="openReason(57)">
+🌷 Card 57
+</div>
+
+<div class="reason-card" onclick="openReason(58)">
+⭐ Card 58
+</div>
+
+<div class="reason-card" onclick="openReason(59)">
+🌹 Card 59
+</div>
+
+<div class="reason-card" onclick="openReason(60)">
+💌 Card 60
+</div><div class="reason-card" onclick="openReason(61)">
+💖 Card 61
+</div>
+
+<div class="reason-card" onclick="openReason(62)">
+🌸 Card 62
+</div>
+
+<div class="reason-card" onclick="openReason(63)">
+🦋 Card 63
+</div>
+
+<div class="reason-card" onclick="openReason(64)">
+✨ Card 64
+</div>
+
+<div class="reason-card" onclick="openReason(65)">
+💫 Card 65
+</div>
+
+<div class="reason-card" onclick="openReason(66)">
+💗 Card 66
+</div>
+
+<div class="reason-card" onclick="openReason(67)">
+🌷 Card 67
+</div>
+
+<div class="reason-card" onclick="openReason(68)">
+⭐ Card 68
+</div>
+
+<div class="reason-card" onclick="openReason(69)">
+🌹 Card 69
+</div>
+
+<div class="reason-card" onclick="openReason(70)">
+💌 Card 70
+</div><div class="reason-card" onclick="openReason(71)">
+💖 Card 71
+</div>
+
+<div class="reason-card" onclick="openReason(72)">
+🌸 Card 72
+</div>
+
+<div class="reason-card" onclick="openReason(73)">
+🦋 Card 73
+</div>
+
+<div class="reason-card" onclick="openReason(74)">
+✨ Card 74
+</div>
+
+<div class="reason-card" onclick="openReason(75)">
+💫 Card 75
+</div>
+
+<div class="reason-card" onclick="openReason(76)">
+💗 Card 76
+</div>
+
+<div class="reason-card" onclick="openReason(77)">
+🌷 Card 77
+</div>
+
+<div class="reason-card" onclick="openReason(78)">
+⭐ Card 78
+</div>
+
+<div class="reason-card" onclick="openReason(79)">
+🌹 Card 79
+</div>
+
+<div class="reason-card" onclick="openReason(80)">
+💌 Card 80
+</div><div class="reason-card" onclick="openReason(81)">
+💖 Card 81
+</div>
+
+<div class="reason-card" onclick="openReason(82)">
+🌸 Card 82
+</div>
+
+<div class="reason-card" onclick="openReason(83)">
+🦋 Card 83
+</div>
+
+<div class="reason-card" onclick="openReason(84)">
+✨ Card 84
+</div>
+
+<div class="reason-card" onclick="openReason(85)">
+💫 Card 85
+</div>
+
+<div class="reason-card" onclick="openReason(86)">
+💗 Card 86
+</div>
+
+<div class="reason-card" onclick="openReason(87)">
+🌷 Card 87
+</div>
+
+<div class="reason-card" onclick="openReason(88)">
+⭐ Card 88
+</div>
+
+<div class="reason-card" onclick="openReason(89)">
+🌹 Card 89
+</div>
+
+<div class="reason-card" onclick="openReason(90)">
+💌 Card 90
+</div><div class="reason-card" onclick="openReason(91)">
+💖 Card 91
+</div>
+
+<div class="reason-card" onclick="openReason(92)">
+🌸 Card 92
+</div>
+
+<div class="reason-card" onclick="openReason(93)">
+🦋 Card 93
+</div>
+
+<div class="reason-card" onclick="openReason(94)">
+✨ Card 94
+</div>
+
+<div class="reason-card" onclick="openReason(95)">
+💫 Card 95
+</div>
+
+<div class="reason-card" onclick="openReason(96)">
+💗 Card 96
+</div>
+
+<div class="reason-card" onclick="openReason(97)">
+🌷 Card 97
+</div>
+
+<div class="reason-card" onclick="openReason(98)">
+⭐ Card 98
+</div>
+
+<div class="reason-card" onclick="openReason(99)">
+🌹 Card 99
+</div>
+
+<div class="reason-card" onclick="openReason(100)">
+💌 Card 100
+</div>
+</div>
+</section>
+
+<div id="reasonPopup"></div>
+
+<section class="final-section">
+
+    <div class="hug-scene">
+
+        <span class="boy"> 👦 </span>
+
+        <span class="girl"> 👧 </span>
+
+        <span class="hug"> 🫂 </span>
+
+    </div>
+
+    <p class="final-text">
+        No matter where life takes us,<br>
+        You will always have a special place in my heart.<br><br>
+        ❤️ Happy Birthday, Areeka Gul ❤️
+    </p>
+
+</section>
+<script>
+
+function openReason(num){
+
+let reasons=[
+"",
+"Your smile makes every moment beautiful. 💖",
+"Your kindness makes you truly special. 🌸",
+"Your presence makes ordinary days feel magical. 🦋",
+"Your positive energy makes everything feel better. ✨",
+"Your honesty makes you truly admirable. 💖",
+"Your beautiful heart makes you special. 🌸",
+"Your words always bring happiness. 🦋",
+"Your kindness is one of your best qualities. 💫",
+"Your smile has a magical charm. 🌷",
+"Your presence makes moments unforgettable. ⭐","Your patience makes you even more special. 💖",
+"Your caring nature shows your beautiful soul. 🌸",
+"Your laughter brings happiness around you. 🦋",
+"Your dreams make you inspiring. ✨",
+"Your respect for others makes you amazing. 💫",
+"Your little efforts mean a lot. 💗",
+"Your confidence makes you shine. 🌷",
+"Your kindness leaves a beautiful impact. ⭐",
+"Your personality is truly wonderful. 🌹",
+"Your friendship is a precious gift. 💌","Your kindness makes every day brighter. 💖",
+"Your smile carries beautiful happiness. 🌸",
+"Your thoughts are always meaningful. 🦋",
+"Your heart is full of goodness. ✨",
+"Your support makes things easier. 💫",
+"Your words create beautiful memories. 💗",
+"Your positive attitude is inspiring. 🌷",
+"Your caring nature makes you unique. ⭐",
+"Your presence brings peaceful moments. 🌹",
+"Your special way of thinking is amazing. 💌","Your beautiful nature makes you unforgettable. 💖",
+"Your smile can brighten any moment. 🌸",
+"Your kindness shows your pure heart. 🦋",
+"Your presence makes conversations special. ✨",
+"Your dreams and goals are inspiring. 💫",
+"Your honesty makes you trustworthy. 💗",
+"Your caring words always feel special. 🌷",
+"Your positivity spreads happiness everywhere. ⭐",
+"Your beautiful personality stands out. 🌹",
+"Your memories are always precious. 💌","Your kindness makes you truly rare. 💖",
+"Your smile creates beautiful moments. 🌸",
+"Your calm nature is very special. 🦋",
+"Your words always bring comfort. ✨",
+"Your heart deserves endless happiness. 💫",
+"Your efforts show your dedication. 💗",
+"Your personality makes you different. 🌷",
+"Your little things make big memories. ⭐",
+"Your care makes people feel valued. 🌹",
+"Your presence is a beautiful blessing. 💌","Your kindness makes every moment meaningful. 💖",
+"Your smile brings light to simple days. 🌸",
+"Your heart is filled with beautiful qualities. 🦋",
+"Your patience shows your strength. ✨",
+"Your positive mindset is inspiring. 💫",
+"Your words always create happiness. 💗",
+"Your dreams make you special. 🌷",
+"Your caring nature is unforgettable. ⭐",
+"Your honesty makes you amazing. 🌹",
+"Your presence makes everything better. 💌","Your smile makes every place feel happier. 💖",
+"Your kindness is something truly beautiful. 🌸",
+"Your thoughts always bring inspiration. 🦋",
+"Your caring heart makes you special. ✨",
+"Your presence creates wonderful memories. 💫",
+"Your personality has a unique charm. 💗",
+"Your support means more than words. 🌷",
+"Your positive vibes make moments brighter. ⭐",
+"Your beautiful soul is unforgettable. 🌹",
+"Your friendship is a treasure forever. 💌","Your way of understanding things is truly special. 💖",
+"Your laughter can turn simple moments into memories. 🌸",
+"Your confidence makes you shine differently. ✨",
+"Your imagination makes conversations interesting. 🦋",
+"Your respect for others shows your beautiful character. 💫",
+"Your little gestures can make someone smile. 💗",
+"Your determination shows how strong you are. 🌷",
+"Your dreams are as beautiful as your heart. ⭐",
+"Your uniqueness is what makes you unforgettable. 🌹",
+"Your positive energy makes every moment special. 💌","Your patience shows the beauty of your heart. 💖",
+"Your creativity makes everything more interesting. 🌸",
+"Your courage helps you face challenges. ✨",
+"Your voice brings a special warmth to conversations. 🦋",
+"Your loyalty makes you truly trustworthy. 💫",
+"Your simple nature makes you easy to admire. 💗",
+"Your ability to forgive shows your kindness. 🌷",
+"Your curiosity makes you learn and grow. ⭐",
+"Your beautiful memories are worth keeping forever. 🌹",
+"Your presence creates a feeling of comfort and peace. 💌","Your ability to make others feel special is beautiful. 💖",
+"Your positive thoughts bring hope to people around you. 🌸",
+"Your sincerity makes your relationships meaningful. ✨",
+"Your passion for your goals is inspiring. 🦋",
+"Your gentle behavior shows your good manners. 💫",
+"Your ability to listen makes conversations better. 💗",
+"Your uniqueness makes you stand apart from others. 🌷",
+"Your kindness towards others shows your beautiful soul. ⭐",
+"Your appreciation for little things makes life brighter. 🌹",
+"Your peaceful nature brings happiness around you. 💌","Your heart carries a kindness that is truly rare. 💖",
+"Your little efforts create unforgettable moments. 🌸",
+"Your honesty makes you someone people can trust. ✨",
+"Your dreams show the beautiful person you want to become. 🦋",
+"Your positive attitude makes difficult days easier. 💫",
+"Your memories are precious pieces of happiness. 💗",
+"Your way of caring makes you incredibly special. 🌷",
+"Your beautiful personality leaves a lasting impression. ⭐",
+"Your existence brings a unique beauty to the world. 🌹",
+"Your journey is a story full of wonderful possibilities. 💌"
+];
+
+
+let box=document.getElementById("reasonPopup");
+
+box.innerHTML=reasons[num];
+
+box.style.display="block";
+
+
+box.onclick = function(){
+    box.style.display="none";
+};
+
+}
+
+</script>
+
+</div>
+
+<script>
+function unlock(){
+
+    let p = document.getElementById("pass").value;
+
+    if(p === "Areeka2207"){
+
+        document.getElementById("lockScreen").style.display = "none";
+        document.getElementById("birthdayPage").style.display = "block";
+
+    }else{
+
+        document.getElementById("msg").innerHTML = "❌ Wrong Password";
+
+    }
+
+}
+</script>
+
+</body>
+</html>
